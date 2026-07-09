@@ -1,0 +1,13 @@
+{
+  "name": "@ai-native-solutions/fallwatcher",
+  "version": "1.0.0",
+  "description": "Ring 5 (observation) flagship · watcher-of-watchers · nightly estate audit + signed report",
+  "type": "module",
+  "main": "scripts/watch.mjs",
+  "bin": {"fallwatcher": "scripts/watch.mjs"},
+  "files": ["scripts", "README.md", "LICENSE"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "https://github.com/sjgant80-hub/fallwatcher.git"},
+  "publishConfig": {"access": "public"}
+}
